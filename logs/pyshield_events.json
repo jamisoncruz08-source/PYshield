@@ -1,0 +1,1024 @@
+[
+    {
+        "time": "23:37:35",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 4.924615634251331,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:35",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 3.9396925074010647,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:35",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 3.9396925074010647,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:35",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 4.924615634251331,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:35",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 8.864308141652396,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:35",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.57",
+        "Value": 3.9396925074010647,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:35",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "10.0.0.57",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:35",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "23.15.254.42",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:35",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "72.145.35.96",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:35",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "72.145.35.117",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 2.768790411024013,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.57",
+        "Value": 11.075161644096053,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "23.15.254.42",
+        "Value": 1.8458602740160086,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "72.145.35.96",
+        "Value": 0.9229301370080043,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "72.145.35.117",
+        "Value": 0.9229301370080043,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.199",
+        "Value": 0.9229301370080043,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 0.9229301370080043,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 1.8458602740160086,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 0.9229301370080043,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 0.9229301370080043,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:36",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "18.97.36.2",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:37",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "10.0.0.31",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:37",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 5.785482875853261,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:37",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 2.479492661079969,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:37",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 4.958985322159938,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:37",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 3.305990214773292,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:37",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "18.97.36.2",
+        "Value": 2.479492661079969,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:37",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 4.958985322159938,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:37",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.57",
+        "Value": 3.305990214773292,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 3.385483953311313,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.250",
+        "Value": 0.8463709883278282,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 2.5391129649834845,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 5.078225929966969,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 1.6927419766556564,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.32",
+        "Value": 1.6927419766556564,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.117",
+        "Value": 0.8463709883278282,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.57",
+        "Value": 3.385483953311313,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:38",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 2.5391129649834845,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:40",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 1.7361726294465243,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:40",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 2.6042589441697865,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:40",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 1.7361726294465243,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:40",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 5.208517888339573,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:40",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 3.4723452588930486,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:40",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "185.26.182.111",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 6.4637837054799485,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 3.2318918527399743,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 3.2318918527399743,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 3.878270223287969,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.57",
+        "Value": 0.6463783705479949,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "185.26.182.111",
+        "Value": 0.6463783705479949,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 0.6463783705479949,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:41",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "169.254.100.1",
+        "Value": 2.5855134821919794,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:42",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 3.5138511224512237,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:42",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 1.7569255612256118,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:42",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.57",
+        "Value": 5.270776683676836,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:42",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 2.635388341838418,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:43",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 2.635388341838418,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:43",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 1.7569255612256118,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:43",
+        "type": "PORT_SCAN",
+        "category": "RECON",
+        "severity": "MEDIUM",
+        "source_ip": "40.160.224.218",
+        "Value": 1,
+        "mitre": {
+            "tactic": "Reconnaissance",
+            "technique": "T1046",
+            "name": "Network Service Scanning"
+        },
+        "response": "ALERT"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 8.745556124093659,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.117",
+        "Value": 0.8745556124093657,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 5.247333674456194,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 4.372778062046829,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 4.372778062046829,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 3.498222449637463,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.213",
+        "Value": 1.7491112248187315,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.57",
+        "Value": 0.8745556124093657,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:44",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "40.160.224.218",
+        "Value": 0.8745556124093657,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:45",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.216",
+        "Value": 2.7026576785075673,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:45",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.78",
+        "Value": 1.8017717856717117,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:45",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.31",
+        "Value": 1.8017717856717117,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:45",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.215",
+        "Value": 0.9008858928358559,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    },
+    {
+        "time": "23:37:45",
+        "type": "HIGH_TRAFFIC",
+        "category": "TRAFFIC",
+        "severity": "HIGH",
+        "source_ip": "10.0.0.19",
+        "Value": 0.9008858928358559,
+        "mitre": {
+            "tactic": "Impact",
+            "technique": "T1498",
+            "name": "Network Denial of Service"
+        },
+        "response": "BLOCK"
+    }
+]
