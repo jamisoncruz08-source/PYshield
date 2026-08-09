@@ -55,6 +55,8 @@ class Detector:
 
         try:
 
+            self.analyze_arp(packet)
+
             if IP not in packet:
                 return
 
@@ -63,8 +65,6 @@ class Detector:
             self.update_statistics(src_ip)
 
             self.analyze_tcp(packet, src_ip)
-
-            self.analyze_arp(packet)
 
             self.detect_high_traffic()
 
